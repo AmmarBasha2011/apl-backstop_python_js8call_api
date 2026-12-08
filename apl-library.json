@@ -1,0 +1,20 @@
+{
+  "name": "backstop_python_js8call_api",
+  "package": "backstop-python-js8call-api",
+  "version": "1.0.0",
+  "title": "مكتبة backstop_python_js8call_api — مكتبة JS8CallAPI للغة APL للغة APL",
+  "description": "مكتبة JS8CallAPI للغة APL. كلمات عربية للغة APL تلف حزمة JS8CallAPI.",
+  "entry": "backstop_python_js8call_api_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "backstop-python-js8call-api"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "backstop_python_js8call_api"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-backstop_python_js8call_api"
+}
